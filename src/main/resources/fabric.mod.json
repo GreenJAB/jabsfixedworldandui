@@ -20,6 +20,9 @@
 		],
 		"client": [
 			"net.greenjab.jabsfixedworldandui.client.JabsFixedWorldAndUIClient"
+		],
+		"sodium:config_api_user": [
+			"net.greenjab.jabsfixedworldandui.client.config.SodiumCompat"
 		]
 	},
 	"mixins": [

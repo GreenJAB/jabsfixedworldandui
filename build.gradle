@@ -3,8 +3,7 @@ plugins {
 	alias(libs.plugins.yamlang)
 }
 
-
-version = "26.1.2-v3"
+version = "26.1.2-v4"
 group = "net.greenjab.jabsfixedworldandui"
 
 base {
@@ -22,6 +21,10 @@ repositories {
 		filter {
 			includeGroup "maven.modrinth"
 		}
+	}
+	maven {
+		name "CaffeineMC"
+		url "https://maven.caffeinemc.net/releases"
 	}
 }
 
@@ -43,6 +46,8 @@ dependencies {
 
 	implementation (libs.mixson)
 	include (libs.mixson)
+
+	compileOnly(libs.sodium)
 }
 
 processResources {
