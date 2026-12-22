@@ -1,0 +1,14 @@
+{
+    "item.minecraft.firework_star.shape.burst": "Kubus",
+    "advancements.husbandry.allay_deliver_cake_to_note_block.description": "Laat een Allay een koekje afleveren bij een muziekblok",
+    "advancements.husbandry.plant_any_sniffer_seed.description": "Plant alle snuffelaarzaadjes",
+    "advancements.adventure.very_very_frightening.description": "Raak een Creeper met bliksem",
+    "advancements.adventure.kill_all_mobs.title": "Genocide!",
+    "advancements.adventure.read_power_from_chiseled_bookshelf.description": "Plaats een betoverd boek in een gebeeldhouwde boekenplank",
+    "merchant.level.1": "Beginner",
+    "merchant.level.2": "Leerling",
+    "merchant.level.3": "Vakman",
+    "merchant.level.4": "Expert",
+    "merchant.level.5": "Meester",
+    "merchant.title": "%s %s"
+}

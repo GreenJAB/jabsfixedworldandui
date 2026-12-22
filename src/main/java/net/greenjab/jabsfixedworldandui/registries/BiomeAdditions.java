@@ -5,7 +5,6 @@ import net.fabricmc.fabric.api.biome.v1.BiomeSelectors;
 import net.greenjab.jabsfixedworldandui.JabsFixedWorldAndUI;
 import net.greenjab.jabsfixedworldandui.other.ModTags;
 import net.minecraft.core.registries.Registries;
-import net.minecraft.data.worldgen.placement.OrePlacements;
 import net.minecraft.resources.ResourceKey;
 import net.minecraft.world.level.levelgen.GenerationStep;
 import net.minecraft.world.level.levelgen.placement.PlacedFeature;
@@ -15,8 +14,8 @@ public class BiomeAdditions {
     public static void registerBiomeAdds() {
         System.out.println("register BiomeAdds");
 
-        BiomeModifications.addFeature(BiomeSelectors.tag(ModTags.IS_OVERWORLD), GenerationStep.Decoration.UNDERGROUND_ORES, OrePlacements.ORE_EMERALD);
-        BiomeModifications.addFeature(BiomeSelectors.tag(ModTags.HAS_BONUS_EMERALD), GenerationStep.Decoration.UNDERGROUND_ORES, of("ore_emerald"));
+        BiomeModifications.addFeature(BiomeSelectors.tag(ModTags.IS_OVERWORLD), GenerationStep.Decoration.UNDERGROUND_ORES, of("ore_emerald"));
+        BiomeModifications.addFeature(BiomeSelectors.tag(ModTags.HAS_BONUS_EMERALD), GenerationStep.Decoration.UNDERGROUND_ORES, of("ore_emerald_large"));
 
         BiomeModifications.addFeature(BiomeSelectors.tag(ModTags.HAS_BONUS_COPPER), GenerationStep.Decoration.UNDERGROUND_ORES, of("ore_copper_extra"));
 
