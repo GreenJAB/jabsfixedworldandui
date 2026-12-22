@@ -64,7 +64,7 @@ public class TrimMaterialsRegistry {
                     JsonObject model = root.getAsJsonObject("model");
                     if (model == null) return;
 
-                    if (!model.has("type") || !model.get("type").getAsString().equals("minecraft:select")) return;
+                    if (!model.has("type") || !model.get("type").getAsString().contains("select")) return;
 
                     JsonArray cases = model.getAsJsonArray("cases");
                     if (cases == null || cases.isEmpty()) return;
@@ -111,7 +111,7 @@ public class TrimMaterialsRegistry {
 
                         String type = object.get("type").getAsString();
 
-                        if ("paletted_permutations".equals(type) || "minecraft:paletted_permutations".equals(type)) {
+                        if (type.contains("paletted_permutations")) {
                             JsonObject permutations = object.getAsJsonObject("permutations");
                             if (permutations == null || permutations.isEmpty()) return;
 
