@@ -12,6 +12,7 @@
     "ClientLevelMixin",
     "FireworkParticlesMixin",
     "GuiMixin",
+	"LightmapRenderStateExtractorMixin",
     "fog.AtmosphericFogEnvironmentMixin",
     "fog.LavaFogEnvironmentMixin",
     "fog.OptionsMixin",
